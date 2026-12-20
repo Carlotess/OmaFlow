@@ -1,0 +1,6 @@
+# Personal runtime state & backups
+history.json
+*.bak
+*.bak.*
+*.log
+.DS_Store

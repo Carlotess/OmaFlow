@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "carlos.tiempos",
+  "name": "OmaFlow",
+  "version": "1.0.0",
+  "author": "Carlos Juarez",
+  "license": "MIT",
+  "description": "Plugin para trackear flujos (work, study, relax, fitness y bloques propios) con mapa de calor estilo GitHub, anillo 24h, reloj de sueño, Memento Mori y tablero Kanban",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "OmaFlow",
+    "description": "Switcher horizontal de flujos con temporizador diario, historial tipo GitHub, anillo 24h, Memento Mori y Kanban",
+    "category": "Productivity",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
