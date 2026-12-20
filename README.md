@@ -8,6 +8,27 @@ Plugin para trackear flujos en la barra de [Omarchy](https://omarchy.org/) (Quic
 | :---: | :---: | :---: | :---: |
 | ![WORK](docs/assets/work.png) | ![STUDY](docs/assets/study.png) | ![RELAX](docs/assets/relax.png) | ![FITNESS](docs/assets/fitness.png) |
 
+## Capturas
+
+Todas las capturas usan datos ficticios.
+
+### Mapa de calor: cada modo con su color y su propia distribución
+
+| ALL | WORK |
+| :---: | :---: |
+| ![ALL](docs/assets/heatmap-all.png) | ![WORK](docs/assets/heatmap-work.png) |
+| **STUDY** | **RELAX** |
+| ![STUDY](docs/assets/heatmap-study.png) | ![RELAX](docs/assets/heatmap-relax.png) |
+| **FITNESS** | **Bloque personalizado (LECTURA)** |
+| ![FITNESS](docs/assets/heatmap-fitness.png) | ![LECTURA](docs/assets/heatmap-custom.png) |
+
+### Menú del día, sueño, Kanban y Memento Mori
+
+![Menú del día con anillo de 24 h y nota](docs/assets/day-menu.png)
+![Reloj de sueño de 24 h](docs/assets/sleep-clock.png)
+![Tablero Kanban](docs/assets/kanban.png)
+![Memento Mori](docs/assets/memento-mori.png)
+
 ## Funcionalidades
 
 - **Cápsula horizontal de modos (`work`, `study`, `relax`, `fitness` + bloques personalizados)**
